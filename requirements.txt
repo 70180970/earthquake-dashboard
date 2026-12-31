@@ -1,0 +1,8 @@
+streamlit>=1.50
+pandas>=2.2
+numpy>=2.0
+matplotlib>=3.9
+seaborn>=0.13.2
+# Only needed to re-run notebooks/analysis.ipynb
+ipykernel>=6.29
+nbconvert>=7.16
