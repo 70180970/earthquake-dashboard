@@ -2,6 +2,8 @@
 
 An interactive dashboard of every earthquake of magnitude 4.5 and above recorded worldwide from 1 January 2025 to 31 December 2026. It answers three questions: where do earthquakes happen most, how does activity change over time, and how do depth and magnitude relate?
 
+**Live dashboard:** https://earthquake-dashboard-70180970.streamlit.app/
+
 ## Install and run
 
 You need Python 3.11 or newer. Open a terminal in this folder:
